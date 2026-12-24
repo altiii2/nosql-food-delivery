@@ -1,0 +1,39 @@
+{
+  "_id": { "$oid": "6763b5e2c2b4e81a9f3d0401" }, "number": "AST-261218-04821", "status": "delivered",
+  "createdAt": { "$date": "2026-12-18T14:05:12Z" }, "eta": { "$date": "2026-12-18T14:45:00Z" },
+  "deliveredAt": { "$date": "2026-12-18T14:41:50Z" },
+  "customer": { "_id": { "$oid": "6763a2b4c2b4e81a9f3d0201" }, "name": "Aigerim Seitkali", "phone": "+77015550123" },
+  "restaurant": {
+    "_id": { "$oid": "6763a1f0c2b4e81a9f3d0101" }, "name": "Kazan Plov House", "phone": "+77172555014",
+    "address": "Kabanbay Batyr Ave 11", "location": { "type": "Point", "coordinates": [71.4306, 51.1282] }
+  },
+  "courier": { "_id": { "$oid": "6763a3c8c2b4e81a9f3d0301" }, "name": "Daniyar Omarov", "phone": "+77475550987", "vehicle": "bike" },
+  "deliveryAddress": {
+    "street": "Turan Ave", "building": "37", "apartment": "112", "floor": 9,
+    "comment": "Entrance from the yard, door code 112K", "location": { "type": "Point", "coordinates": [71.4127, 51.1205] }
+  },
+  "items": [
+    {
+      "menuItemId": { "$oid": "6763a1f0c2b4e81a9f3d0111" }, "name": "Plov, Tashkent style", "unitPrice": 2890,
+      "quantity": 2, "options": [{ "name": "Double meat", "price": 900 }], "lineTotal": 7580
+    },
+    {
+      "menuItemId": { "$oid": "6763a1f0c2b4e81a9f3d0114" }, "name": "Ayran, 0.5 l", "unitPrice": 450, "quantity": 2,
+      "options": [], "lineTotal": 900
+    }
+  ],
+  "totals": { "subtotal": 8480, "deliveryFee": 590, "serviceFee": 250, "total": 9320 },
+  "payment": { "method": "card", "status": "paid" },
+  "statusHistory": [
+    { "status": "placed", "at": { "$date": "2026-12-18T14:05:12Z" }, "by": "customer" },
+    { "status": "accepted", "at": { "$date": "2026-12-18T14:06:03Z" }, "by": "restaurant" },
+    { "status": "preparing", "at": { "$date": "2026-12-18T14:06:30Z" }, "by": "restaurant" },
+    { "status": "ready", "at": { "$date": "2026-12-18T14:24:40Z" }, "by": "restaurant" },
+    { "status": "picked_up", "at": { "$date": "2026-12-18T14:27:15Z" }, "by": "courier" },
+    { "status": "delivered", "at": { "$date": "2026-12-18T14:41:50Z" }, "by": "courier" }
+  ],
+  "review": {
+    "food": 5, "delivery": 5, "comment": "Plov was still hot, the courier called before arriving",
+    "createdAt": { "$date": "2026-12-18T15:02:31Z" }
+  }
+}

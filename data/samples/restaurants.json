@@ -1,0 +1,37 @@
+{
+  "_id": { "$oid": "6763a1f0c2b4e81a9f3d0101" }, "name": "Kazan Plov House", "phone": "+77172555014",
+  "cuisines": ["uzbek", "kazakh"], "address": { "street": "Kabanbay Batyr Ave", "building": "11" },
+  "location": { "type": "Point", "coordinates": [71.4306, 51.1282] },
+  "openingHours": [
+    { "day": 1, "open": "10:00", "close": "23:00" }, { "day": 2, "open": "10:00", "close": "23:00" },
+    { "day": 3, "open": "10:00", "close": "23:00" }, { "day": 4, "open": "10:00", "close": "23:00" },
+    { "day": 5, "open": "10:00", "close": "23:30" }, { "day": 6, "open": "11:00", "close": "23:30" },
+    { "day": 7, "open": "11:00", "close": "22:00" }
+  ],
+  "delivery": { "minOrder": 3000, "fee": 590, "radiusKm": 6.5, "prepMinutes": 20 },
+  "rating": { "avg": 4.62, "count": 1873, "sum": 8653 }, "isActive": true,
+  "menu": [
+    {
+      "_id": { "$oid": "6763a1f0c2b4e81a9f3d0111" }, "name": "Plov, Tashkent style", "category": "Main dishes",
+      "price": 2890, "description": "Rice with beef, yellow carrot, chickpeas and a quail egg, 400 g",
+      "options": [{ "name": "Double meat", "price": 900 }], "isAvailable": true,
+      "photoUrl": "https://cdn.example.com/menu/6763a1f0c2b4e81a9f3d0111.jpg"
+    },
+    {
+      "_id": { "$oid": "6763a1f0c2b4e81a9f3d0112" }, "name": "Lagman", "category": "Soups", "price": 2490,
+      "description": "Hand-pulled noodles with beef, bell pepper and radish, 450 g",
+      "options": [{ "name": "Extra noodles", "price": 400 }], "isAvailable": true,
+      "photoUrl": "https://cdn.example.com/menu/6763a1f0c2b4e81a9f3d0112.jpg"
+    },
+    {
+      "_id": { "$oid": "6763a1f0c2b4e81a9f3d0113" }, "name": "Samsa with beef", "category": "Bakery", "price": 790,
+      "description": "Baked in a tandyr, 1 piece", "options": [], "isAvailable": false,
+      "photoUrl": "https://cdn.example.com/menu/6763a1f0c2b4e81a9f3d0113.jpg"
+    },
+    {
+      "_id": { "$oid": "6763a1f0c2b4e81a9f3d0114" }, "name": "Ayran, 0.5 l", "category": "Drinks", "price": 450,
+      "options": [], "isAvailable": true
+    }
+  ],
+  "createdAt": { "$date": "2025-11-03T09:12:00Z" }
+}

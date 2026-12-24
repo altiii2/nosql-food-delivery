@@ -1,0 +1,6 @@
+{
+  "_id": { "$oid": "6763a3c8c2b4e81a9f3d0301" }, "name": "Daniyar Omarov", "phone": "+77475550987", "vehicle": "bike",
+  "status": "available", "activeOrderIds": [], "currentLocation": { "type": "Point", "coordinates": [71.4131, 51.1209] },
+  "locationUpdatedAt": { "$date": "2026-12-18T14:42:05Z" }, "rating": { "avg": 4.91, "count": 912, "sum": 4478 },
+  "createdAt": { "$date": "2026-03-02T08:00:00Z" }
+}

@@ -1,0 +1,16 @@
+{
+  "_id": { "$oid": "6763a2b4c2b4e81a9f3d0201" }, "name": "Aigerim Seitkali", "phone": "+77015550123",
+  "email": "aigerim.seitkali@example.com",
+  "addresses": [
+    {
+      "_id": { "$oid": "6763a2b4c2b4e81a9f3d0211" }, "label": "home", "street": "Turan Ave", "building": "37",
+      "apartment": "112", "floor": 9, "location": { "type": "Point", "coordinates": [71.4127, 51.1205] },
+      "comment": "Entrance from the yard, door code 112K"
+    },
+    {
+      "_id": { "$oid": "6763a2b4c2b4e81a9f3d0212" }, "label": "work", "street": "Mangilik El Ave", "building": "55/20",
+      "location": { "type": "Point", "coordinates": [71.4185, 51.0889] }, "comment": "Block C, leave at the reception"
+    }
+  ],
+  "createdAt": { "$date": "2026-02-14T10:31:00Z" }
+}
